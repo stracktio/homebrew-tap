@@ -6,8 +6,8 @@ class Strackt < Formula
   # here on every tag (the version is scanned from the URL). The phar is
   # published as a release asset on THIS (public) tap repo, because the cli
   # source repo is private and its release assets aren't anonymously downloadable.
-  url "https://github.com/stracktio/homebrew-tap/releases/download/v0.23.0/strackt-v0.23.0.phar"
-  sha256 "d805374c4422bb440d5df05e1c08d94b471ca5c92da09095610ea3556a64b7d9"
+  url "https://github.com/stracktio/homebrew-tap/releases/download/v0.24.0/strackt-v0.24.0.phar"
+  sha256 "8fb1657feaefab3051fbbe96d27ea92aa21f7f3117f92be71ddf8cac9c2e23b9"
 
   depends_on "php"
 
